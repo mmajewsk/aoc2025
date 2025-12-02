@@ -1,0 +1,16 @@
+[project]
+name = "2025"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "python-lsp-black>=2.0.0",
+    "python-lsp-isort>=0.2.1",
+    "python-lsp-server[all]>=1.13.2",
+]
+
+[tool.black]
+line-length = 79
+[tool.isort]
+profile = "black"
